@@ -40,7 +40,9 @@ export const translations = {
     "projects.rinos":
       "Tourism website for exploring destinations, travel packages, and services through a responsive interface. It includes an administration panel to manage packages, featured destinations, and other site content, with Supabase as its database. Deployed on Vercel.",
     "projects.earplugs":
-      "Product showcase and catalog for Earplugs MDZ. Its administration panel lets the owner update images, add products, adjust prices, and review key website statistics. It uses Supabase as its database and is deployed on Vercel.",
+      "Website for Cella earplugs Mdz with a catalog filterable by series, expandable photo galleries, WhatsApp inquiries, and an interactive 3D view built with Three.js.",
+    "projects.earplugsAdmin":
+      "Its private panel manages products, prices, and colors; optimizes, uploads, and reorders photos; and saves drafts or publishes products. It includes visit and visitor statistics, charts by period, and country and browser breakdowns. Deployed on Cloudflare Workers, with D1 for products and visits and Workers KV for images.",
     "projects.stg":
       "Tourism platform with a trip catalog, PDF itineraries, photo gallery, testimonials, and WhatsApp inquiries.",
     "projects.stgAdmin":
@@ -121,7 +123,9 @@ export const translations = {
     "projects.rinos":
       "Sitio de turismo para explorar destinos, paquetes y servicios de viaje desde una interfaz adaptable a distintos dispositivos. Incluye un panel de administración para gestionar paquetes, destinos destacados y otros contenidos, con Supabase como base de datos. Desplegado en Vercel.",
     "projects.earplugs":
-      "Sitio de presentación y catálogo de productos de Earplugs MDZ. Cuenta con un panel de administración para actualizar imágenes, agregar productos, modificar precios y consultar las principales estadísticas del sitio. Utiliza Supabase como base de datos y está desplegado en Vercel.",
+      "Sitio de Cella earplugs Mdz con catálogo filtrable por serie, galerías ampliables, consultas por WhatsApp y una vista 3D interactiva con Three.js.",
+    "projects.earplugsAdmin":
+      "Su panel privado permite gestionar productos, precios y colores; optimizar, cargar y ordenar fotos; guardar borradores y publicar productos. Incluye estadísticas de visitas y visitantes, gráficos por período y desglose por país y navegador. Desplegado en Cloudflare Workers, con D1 para productos y visitas y Workers KV para imágenes.",
     "projects.stg":
       "Plataforma de turismo con catálogo de viajes, programas en PDF, galería, testimonios y consultas por WhatsApp.",
     "projects.stgAdmin":
