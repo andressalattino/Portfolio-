@@ -42,6 +42,20 @@ export const translations = {
       "Personal finance web app in development for Argentina. It tracks balances and transactions in multiple currencies, organizes recurring payments, and imports bank statements for review before saving transactions.",
     "projects.flujarioInsights":
       "It charts income and expenses by period and category and includes exchange rates, a stock watchlist, and financial news.",
+    "flujario.learnMore": "Learn more",
+    "flujario.learnMoreLabel": "Learn more about Flujario",
+    "flujario.back": "Back to projects",
+    "flujario.heading": "Why I built Flujario",
+    "flujario.origin":
+      "Flujario started with something I noticed among people I know. Several of them wrote down taxes and upcoming payments on paper or in Excel. When I talked to them, I realized how easy it was to miss a due date and how hard it was to tell where their money had gone at the end of the month.",
+    "flujario.paymentsHeading": "Due dates and spending",
+    "flujario.payments":
+      "I built a dashboard that shows which payments are overdue and which are coming up. To track your spending, you can import a bank statement and review the transactions before saving them. That saves you from entering each purchase by hand.",
+    "flujario.charts":
+      "The charts show how much you spend in each category and help you spot small, recurring expenses that add up over time. Seeing them together can help you decide what to cut back on if you want to save.",
+    "flujario.marketsHeading": "Markets and financial news",
+    "flujario.markets":
+      "I also added a section to follow companies in the S&P 100 and Nasdaq-100, and a place to read financial news. I wanted people to be able to organize their accounts and find that information in the same dashboard.",
     "projects.rinos":
       "Tourism website for exploring destinations, travel packages, and services through a responsive interface. It includes an administration panel to manage packages, featured destinations, and other site content, with Supabase as its database. Deployed on Vercel.",
     "projects.earplugs":
@@ -84,6 +98,7 @@ export const translations = {
     "title.index": "Andres Salattino | Home",
     "title.about": "Andres Salattino | About me",
     "title.projects": "Andres Salattino | Projects",
+    "title.flujario": "Why I built Flujario | Andres Salattino",
     "title.contact": "Andres Salattino | Contact me",
     "title.education": "Andres Salattino | Education",
   },
@@ -131,6 +146,20 @@ export const translations = {
       "Aplicación web de finanzas personales en desarrollo para Argentina. Permite registrar saldos y movimientos en varias monedas, organizar pagos recurrentes e importar resúmenes bancarios para revisar los movimientos antes de guardarlos.",
     "projects.flujarioInsights":
       "Incluye gráficos de ingresos y egresos por período y categoría, cotizaciones de divisas, seguimiento de acciones favoritas y noticias financieras.",
+    "flujario.learnMore": "Conocé más",
+    "flujario.learnMoreLabel": "Conocé más sobre Flujario",
+    "flujario.back": "Volver a proyectos",
+    "flujario.heading": "Por qué creé Flujario",
+    "flujario.origin":
+      "La idea de Flujario salió de algo que veía en mi entorno. Varias personas anotaban los impuestos y los pagos que tenían pendientes en papel o en Excel. Al hablar con ellas, me di cuenta de que era fácil que se pasara un vencimiento y de que costaba saber en qué se había ido la plata al final del mes.",
+    "flujario.paymentsHeading": "Vencimientos y gastos",
+    "flujario.payments":
+      "Armé un panel que te muestra qué pagos ya vencieron y cuáles se acercan. Para registrar tus gastos, podés importar un resumen bancario y revisar los movimientos antes de guardarlos. Así evitás cargar cada compra a mano.",
+    "flujario.charts":
+      "Con los gráficos podés ver cuánto gastás por categoría y detectar gastos hormiga, esas compras chicas que parecen poca cosa hasta que las sumás. Verlas juntas te ayuda a decidir dónde ajustar si querés ahorrar.",
+    "flujario.marketsHeading": "Mercados y noticias financieras",
+    "flujario.markets":
+      "También sumé una sección para seguir empresas del S&P 100 y el Nasdaq-100, y un espacio para consultar noticias financieras. La idea es que puedas ordenar tus cuentas y tener a mano esa información en el mismo panel.",
     "projects.rinos":
       "Sitio de turismo para explorar destinos, paquetes y servicios de viaje desde una interfaz adaptable a distintos dispositivos. Incluye un panel de administración para gestionar paquetes, destinos destacados y otros contenidos, con Supabase como base de datos. Desplegado en Vercel.",
     "projects.earplugs":
@@ -172,6 +201,7 @@ export const translations = {
     "title.index": "Andres Salattino | Inicio",
     "title.about": "Andres Salattino | Sobre mí",
     "title.projects": "Andres Salattino | Proyectos",
+    "title.flujario": "Por qué creé Flujario | Andres Salattino",
     "title.contact": "Andres Salattino | Contacto",
     "title.education": "Andres Salattino | Educación",
   },

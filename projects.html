@@ -131,7 +131,10 @@
         <span data-i18n="projects.intro">Here are some of the projects I have worked on.</span>
       </p>
       <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        <article class="border rounded-xl p-6 bg-white shadow-md flex flex-col text-left">
+        <article
+          id="flujario"
+          class="border rounded-xl p-6 bg-white shadow-md flex flex-col text-left"
+        >
           <h2 class="text-xl font-bold mb-4">Flujario</h2>
           <div class="text-sm mb-6 leading-relaxed space-y-3">
             <p data-i18n="projects.flujario">
@@ -156,10 +159,17 @@
           </div>
           <div class="flex flex-wrap gap-4 mt-auto text-sm font-semibold">
             <a
+              href="flujario.html"
+              class="arcane-button"
+              data-i18n-aria="flujario.learnMoreLabel"
+              aria-label="Learn more about Flujario"
+              ><span data-i18n="flujario.learnMore">Learn more</span></a
+            >
+            <a
               href="https://github.com/andressalattino/Flujario"
               target="_blank"
               rel="noopener noreferrer"
-              class="arcane-button"
+              class="arcane-button arcane-button--secondary"
               ><svg width="20" height="20" aria-hidden="true">
                 <use href="assets/sprites.svg#github"></use>
               </svg><span data-i18n="projects.code">View code</span></a

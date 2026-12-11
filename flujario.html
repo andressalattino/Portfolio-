@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/logo_asd-removebg-preview.png">
+    <!-- Critical preferences run before styles, external resources, and the first paint. -->
+    <style>
+    html {
+      background-color: #c8d6d7;
+      color-scheme: light;
+    }
+    html.dark {
+      background-color: #11101b;
+      color-scheme: dark;
+    }
+    html[data-preferences-pending] body {
+      visibility: hidden;
+    }
+    </style>
+    <script>
+    (() => {
+      const root = document.documentElement;
+      let language = "en";
+      try {
+        root.classList.toggle("dark", localStorage.getItem("tema") === "dark");
+        language = localStorage.getItem("portfolio-language") === "es" ? "es" : "en";
+      } catch {
+        // Keep the default preferences when storage is unavailable.
+      }
+      root.lang = language;
+      root.setAttribute("data-preferences-pending", "");
+      // A failed module must not leave the page permanently invisible.
+      const revealFallback = () => {
+        root.lang = "en";
+        root.removeAttribute("data-preferences-pending");
+      };
+      const timeout = setTimeout(revealFallback, 10000);
+      document.addEventListener("preferences-ready", () => clearTimeout(timeout), { once: true });
+      window.addEventListener(
+        "error",
+        (event) => {
+          if (event.target instanceof HTMLScriptElement && event.target.type === "module") {
+            clearTimeout(timeout);
+            revealFallback();
+          }
+        },
+        true,
+      );
+    })();
+    </script>
+    <title data-i18n="title.flujario">Why I built Flujario | Andres Salattino</title>
+    <meta
+      name="description"
+      content="La historia detrás de Flujario, una app para ordenar vencimientos, registrar gastos y entender mejor tus finanzas."
+    >
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Por qué creé Flujario">
+    <meta
+      property="og:description"
+      content="Cómo una conversación sobre pagos en papel y Excel se convirtió en una app de finanzas personales."
+    >
+    <meta property="og:url" content="https://portfolio-ebon-three-21.vercel.app/flujario.html">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="src/js/tailwind-config.js"></script>
+    <link href="src/Styles.css" rel="stylesheet">
+    <link rel="modulepreload" href="src/js/translations.js">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="arcane-page arcane-page--projects">
+    <div id="page-atmosphere" class="page-atmosphere" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-link"><span data-i18n="skip">Skip to content</span></a>
+    <header class="site-header">
+      <a href="index.html" class="brand" data-i18n-aria="nav.home" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-caption">Andres<br>Salattino</span>
+      </a>
+      <div class="header-controls">
+        <nav class="desktop-nav" data-i18n-aria="menu.toggle" aria-label="Navigation menu">
+          <a href="index.html"><span data-i18n="nav.home">Home</span></a
+          ><a href="about.html"><span data-i18n="nav.about">About me</span></a
+          ><a href="projects.html"><span data-i18n="nav.projects">Projects</span></a
+          ><a href="education.html"><span data-i18n="nav.education">Education</span></a
+          ><a href="contact.html"><span data-i18n="nav.contact">Contact me</span></a>
+        </nav>
+        <div class="language-control">
+          <label for="language-select" data-i18n="language.label">Language</label>
+          <select id="language-select">
+            <option value="en" lang="en">EN</option>
+            <option value="es" lang="es">ES</option>
+          </select>
+        </div>
+        <button
+          id="theme-toggle"
+          type="button"
+          class="theme-toggle"
+          data-i18n-aria="theme.toggle"
+          aria-label="Switch between Piltover and Zaun"
+          aria-pressed="false"
+        >
+          <svg width="18" height="18" aria-hidden="true">
+            <use href="assets/sprites.svg#sun"></use>
+          </svg>
+          <span class="theme-name--light" aria-hidden="true">Piltover</span
+          ><span class="theme-name--dark" aria-hidden="true">Zaun</span>
+        </button>
+        <button
+          id="menu-toggle"
+          type="button"
+          class="menu-toggle"
+          data-i18n-aria="menu.toggle"
+          aria-label="Navigation menu"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+        >
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="assets/sprites.svg#icono-nav"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <nav id="mobile-menu" hidden data-i18n-aria="menu.toggle" aria-label="Navigation menu">
+      <a href="index.html"><span data-i18n="nav.home">Home</span></a
+      ><a href="about.html"><span data-i18n="nav.about">About me</span></a
+      ><a href="projects.html"><span data-i18n="nav.projects">Projects</span></a
+      ><a href="education.html"><span data-i18n="nav.education">Education</span></a
+      ><a href="contact.html"><span data-i18n="nav.contact">Contact me</span></a>
+    </nav>
+    <main id="main-content" class="project-story">
+      <a href="projects.html#flujario" class="project-story-back">
+        <span aria-hidden="true">←</span>
+        <span data-i18n="flujario.back">Back to projects</span>
+      </a>
+      <article aria-labelledby="flujario-title">
+        <h1 id="flujario-title" data-i18n="flujario.heading">Why I built Flujario</h1>
+        <p data-i18n="flujario.origin">
+          Flujario started with something I noticed among people I know. Several of them wrote down
+          taxes and upcoming payments on paper or in Excel. When I talked to them, I realized how
+          easy it was to miss a due date and how hard it was to tell where their money had gone at
+          the end of the month.
+        </p>
+        <section aria-labelledby="flujario-payments-title">
+          <h2 id="flujario-payments-title" data-i18n="flujario.paymentsHeading">
+            Due dates and spending
+          </h2>
+          <p data-i18n="flujario.payments">
+            I built a dashboard that shows which payments are overdue and which are coming up. To
+            track your spending, you can import a bank statement and review the transactions before
+            saving them. That saves you from entering each purchase by hand.
+          </p>
+          <p data-i18n="flujario.charts">
+            The charts show how much you spend in each category and help you spot small, recurring
+            expenses that add up over time. Seeing them together can help you decide what to cut
+            back on if you want to save.
+          </p>
+        </section>
+        <section aria-labelledby="flujario-markets-title">
+          <h2 id="flujario-markets-title" data-i18n="flujario.marketsHeading">
+            Markets and financial news
+          </h2>
+          <p data-i18n="flujario.markets">
+            I also added a section to follow companies in the S&amp;P 100 and Nasdaq-100, and a
+            place to read financial news. I wanted people to be able to organize their accounts and
+            find that information in the same dashboard.
+          </p>
+        </section>
+        <a
+          href="https://github.com/andressalattino/Flujario"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="arcane-button"
+          ><svg width="20" height="20" aria-hidden="true">
+            <use href="assets/sprites.svg#github"></use>
+          </svg><span data-i18n="projects.code">View code</span></a
+        >
+      </article>
+    </main>
+    <footer class="site-footer">
+      <span data-i18n="site.signature">Andres Salattino · Web Developer</span>
+      <span class="world-indicator"
+        ><span class="theme-name--light">Piltover / City of Progress</span
+        ><span class="theme-name--dark">Zaun / The Undercity</span></span
+      >
+    </footer>
+  </body>
+</html>

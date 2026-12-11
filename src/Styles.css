@@ -1126,6 +1126,44 @@ html.dark .education-character {
 .projects-main article .arcane-button-label {
   min-height: 34px;
 }
+.arcane-page .project-story {
+  max-width: 740px;
+  padding-block: clamp(42px, 6vw, 82px);
+}
+.project-story-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  margin-bottom: 20px;
+  color: var(--ink);
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.project-story article p {
+  max-width: 66ch;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+.project-story p + p {
+  margin-top: 0.875rem;
+}
+.project-story section {
+  margin-top: 2rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+}
+.project-story article h2 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.375rem, 3vw, 1.75rem);
+  font-weight: 600;
+}
+.project-story article > .arcane-button {
+  margin-top: 1.75rem;
+}
 .contact-main {
   display: flex;
   flex-direction: column;
