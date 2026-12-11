@@ -132,6 +132,41 @@
       </p>
       <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         <article class="border rounded-xl p-6 bg-white shadow-md flex flex-col text-left">
+          <h2 class="text-xl font-bold mb-4">Flujario</h2>
+          <div class="text-sm mb-6 leading-relaxed space-y-3">
+            <p data-i18n="projects.flujario">
+              Personal finance web app in development for Argentina. It tracks balances and
+              transactions in multiple currencies, organizes recurring payments, and imports bank
+              statements for review before saving transactions.
+            </p>
+            <p data-i18n="projects.flujarioInsights">
+              It charts income and expenses by period and category and includes exchange rates, a
+              stock watchlist, and financial news.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full">React Router</span
+            ><span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full">TypeScript</span
+            ><span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full">Tailwind CSS</span
+            ><span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full"
+              >Cloudflare Workers</span
+            ><span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full">Cloudflare D1</span
+            ><span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full">Drizzle ORM</span
+            ><span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full">Clerk</span>
+          </div>
+          <div class="flex flex-wrap gap-4 mt-auto text-sm font-semibold">
+            <a
+              href="https://github.com/andressalattino/Flujario"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="arcane-button"
+              ><svg width="20" height="20" aria-hidden="true">
+                <use href="assets/sprites.svg#github"></use>
+              </svg><span data-i18n="projects.code">View code</span></a
+            >
+          </div>
+        </article>
+        <article class="border rounded-xl p-6 bg-white shadow-md flex flex-col text-left">
           <h2 class="text-xl font-bold mb-4">Rinos Turismo</h2>
           <p class="text-sm mb-6 leading-relaxed">
             <span data-i18n="projects.rinos"
@@ -346,7 +381,7 @@
       </p>
     </main>
     <footer class="site-footer">
-      <span>Andres Salattino · Frontend Developer</span>
+      <span data-i18n="site.signature">Andres Salattino · Web Developer</span>
       <span class="world-indicator"
         ><span class="theme-name--light">Piltover / City of Progress</span
         ><span class="theme-name--dark">Zaun / The Undercity</span></span

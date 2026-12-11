@@ -9,8 +9,9 @@ export const translations = {
     "theme.toggle": "Switch between Piltover and Zaun",
     "menu.toggle": "Navigation menu",
     skip: "Skip to content",
-    "home.subtitle":
-      "Frontend Developer, creating responsive and easy-to-use web interfaces with attention to detail 🚀",
+    "site.signature": "Andres Salattino · Web Developer",
+    "home.eyebrow": "Portfolio / Web Developer",
+    "home.subtitle": "I build web applications, from the interface to the server and database.",
     "home.projects": "Explore projects",
     "home.isha.hint": "Tap me",
     "home.isha.step1": "Follow Isha, 1 of 4",
@@ -29,14 +30,18 @@ export const translations = {
     "image.contact": "Avatar holding a phone",
     "about.greeting": "Hi, I'm Andres.",
     "about.study":
-      "I'm currently studying the Programming Degree at UTN and I'm passionate about the world of web development.",
+      "I graduated from the University Technician in Programming program at UTN Mendoza.",
     "about.work":
-      "I work as a Frontend Developer, with experience in HTML, CSS, JavaScript, Java, and Tailwind CSS to build modern and efficient interfaces.",
+      "I build web applications with React, TypeScript, and Tailwind CSS. I also work on server-side logic, authentication, and database design.",
     "about.data":
-      "I also have knowledge of databases, including some MongoDB, and have explored Python, which helps me broaden my perspective as a developer.",
+      "My projects include product catalogs, admin dashboards, and spending analysis tools. I've worked with Cloudflare Workers, D1, and Supabase for server-side logic and data storage.",
     "about.growth":
       "I'm eager to keep learning and growing, always looking for new challenges to improve my skills and add value to every project I work on.",
     "projects.intro": "Here are some of the projects I have worked on.",
+    "projects.flujario":
+      "Personal finance web app in development for Argentina. It tracks balances and transactions in multiple currencies, organizes recurring payments, and imports bank statements for review before saving transactions.",
+    "projects.flujarioInsights":
+      "It charts income and expenses by period and category and includes exchange rates, a stock watchlist, and financial news.",
     "projects.rinos":
       "Tourism website for exploring destinations, travel packages, and services through a responsive interface. It includes an administration panel to manage packages, featured destinations, and other site content, with Supabase as its database. Deployed on Vercel.",
     "projects.earplugs":
@@ -74,7 +79,7 @@ export const translations = {
       "I'll be happy to connect and chat about tech, projects, or new opportunities.",
     "contact.send": "Send an email",
     "education.intro":
-      "2nd-year student of the University Technician in Programming program at the National Technological University (UTN) – Mendoza.",
+      "University Technician in Programming · National Technological University (UTN), Mendoza Regional Faculty.",
     "education.skills": "My skills",
     "title.index": "Andres Salattino | Home",
     "title.about": "Andres Salattino | About me",
@@ -92,8 +97,10 @@ export const translations = {
     "theme.toggle": "Cambiar entre Piltover y Zaun",
     "menu.toggle": "Menú de navegación",
     skip: "Ir al contenido",
+    "site.signature": "Andres Salattino · Desarrollador web",
+    "home.eyebrow": "Portfolio / Desarrollador web",
     "home.subtitle":
-      "Desarrollador Frontend: creo interfaces web adaptables y fáciles de usar, con atención a cada detalle 🚀",
+      "Desarrollo aplicaciones web, desde la interfaz hasta el servidor y la base de datos.",
     "home.projects": "Explorar proyectos",
     "home.isha.hint": "Tocame",
     "home.isha.step1": "Seguir a Isha, 1 de 4",
@@ -112,14 +119,18 @@ export const translations = {
     "image.contact": "Avatar con un teléfono",
     "about.greeting": "Hola, soy Andres.",
     "about.study":
-      "Actualmente estudio la Tecnicatura en Programación en la UTN y me apasiona el mundo del desarrollo web.",
+      "Soy Técnico Universitario en Programación, egresado de la UTN Facultad Regional Mendoza.",
     "about.work":
-      "Trabajo como desarrollador Frontend, con experiencia en HTML, CSS, JavaScript, Java y Tailwind CSS para crear interfaces modernas y eficientes.",
+      "Desarrollo aplicaciones web con React, TypeScript y Tailwind CSS. También trabajo en la lógica del servidor, la autenticación y el diseño de bases de datos.",
     "about.data":
-      "También tengo conocimientos de bases de datos, incluyendo algo de MongoDB, y he explorado Python, lo que me permite ampliar mi perspectiva como desarrollador.",
+      "Mis proyectos incluyen catálogos de productos, paneles de administración y herramientas de análisis de gastos. Para la lógica del servidor y el almacenamiento de datos, trabajé con Cloudflare Workers, D1 y Supabase.",
     "about.growth":
       "Me entusiasma seguir aprendiendo y creciendo. Busco nuevos desafíos para mejorar mis habilidades y aportar valor a cada proyecto en el que participo.",
     "projects.intro": "Estos son algunos de los proyectos en los que trabajé.",
+    "projects.flujario":
+      "Aplicación web de finanzas personales en desarrollo para Argentina. Permite registrar saldos y movimientos en varias monedas, organizar pagos recurrentes e importar resúmenes bancarios para revisar los movimientos antes de guardarlos.",
+    "projects.flujarioInsights":
+      "Incluye gráficos de ingresos y egresos por período y categoría, cotizaciones de divisas, seguimiento de acciones favoritas y noticias financieras.",
     "projects.rinos":
       "Sitio de turismo para explorar destinos, paquetes y servicios de viaje desde una interfaz adaptable a distintos dispositivos. Incluye un panel de administración para gestionar paquetes, destinos destacados y otros contenidos, con Supabase como base de datos. Desplegado en Vercel.",
     "projects.earplugs":
@@ -156,7 +167,7 @@ export const translations = {
     "contact.outro": "Me encantará conversar sobre tecnología, proyectos y nuevas oportunidades.",
     "contact.send": "Enviar un correo",
     "education.intro":
-      "Estudiante de segundo año de la Tecnicatura Universitaria en Programación en la Universidad Tecnológica Nacional (UTN), Facultad Regional Mendoza.",
+      "Técnico Universitario en Programación · Universidad Tecnológica Nacional (UTN), Facultad Regional Mendoza.",
     "education.skills": "Mis habilidades",
     "title.index": "Andres Salattino | Inicio",
     "title.about": "Andres Salattino | Sobre mí",
